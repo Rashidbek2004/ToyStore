@@ -1,0 +1,550 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+body {
+  background-color: #f8f8f8;
+}
+
+nav {
+  background-color: #a5c926;
+  color: white;
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav .container .span1 span {
+  font-size: 13px;
+}
+
+nav .container .icons i {
+  font-size: 13px;
+}
+
+.hero .container {
+  align-items: center;
+  padding: 22px 0px;
+}
+
+.hero .container .toystore {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero .container .toystore .logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.hero .container .toystore .logo .links {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  font-size: 20px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.hero .container .toystore .logo .links a {
+  text-decoration: none;
+}
+
+.hero .container .toystore .logo h1 {
+  font-size: 35px;
+}
+
+.hero .container .cart {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.hero .container .cart h4 {
+  font-size: 25px;
+}
+
+.hero .container .cart i {
+  font-size: 22px;
+}
+
+.hero .container .cart button {
+  padding: 4px 6px;
+  border-radius: 50%;
+  border: none;
+  background-color: #a5c926;
+  color: white;
+}
+
+.section1 .container {
+  position: relative;
+  margin-bottom: 130px;
+}
+
+
+
+.section1 .container img {
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-bottom: 40px;
+}
+
+.section1 .container .card {
+  width: 20%;
+  height: 25vh;
+  background-color: white;
+  top: 215px;
+  left: 540px;
+  position: absolute;
+  text-align: center;
+  padding-top: 30px;
+  border-radius: 8px;
+  padding: 22px 30px;
+}
+
+.section1 .container .card h6 {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.section1 .container .card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.section1 .container .card button {
+  padding: 7px 15px;
+  border-radius: 18px;
+  background-color: #a5c926;
+  color: white;
+  border: none;
+}
+
+.section2 .container .cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section2 .container .cards .card1 {
+  width: 40%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+  background-color: #fb416b;
+  border-radius: 12px;
+}
+
+.section2 .container .cards .card2 {
+  width: 40%;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+  background-color: #ffc12c;
+}
+
+.section2 .container .cards .card1 .image img {
+  margin: -50px 0px;
+}
+
+.section2 .container .cards .card2 .image img {
+  margin: -50px 0px;
+}
+
+.section2 .container .cards .card1 .animals h3 {
+  font-size: 30px;
+  margin-right: 20px;
+}
+
+.section2 .container .cards .card1 .animals .anim {
+  margin-left: 102px;
+}
+
+.section2 .container .cards .card1 .animals h3 {
+  font-size: 30px;
+  margin-left: 20px;
+}
+
+.section2 .container .cards .card1 .animals button {
+  padding: 7px 13px;
+  margin-left: 20px;
+}
+
+.section2 .container .cards .card2 .animals h3 {
+  font-size: 30px;
+  margin-right: 20px;
+}
+
+.section2 .container .cards .card1 .animals button {
+  border: none;
+  border-radius: 15px;
+  margin-top: 8px;
+}
+
+.section2 .container .cards .card2 .animals .anim {
+  margin-left: 102px;
+  border: none;
+  border-radius: 15px;
+  margin-top: 8px;
+}
+
+.section2 .container .cards .card1 .animals h3 {
+  color: white;
+  font-size: 30px;
+  margin-left: 20px;
+}
+
+.section2 .container .cards .card2 .animals h3 {
+  color: white;
+  font-size: 30px;
+  margin-left: 20px;
+}
+
+.section2 .container .cards .card2 .animals button {
+  padding: 7px 13px;
+  margin-left: 20px;
+}
+
+.section3 .container {
+  margin-bottom: 30px;
+}
+.section3 .container .cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 15px 0px;
+}
+
+.section3 .container .cards .card {
+  width: 20%;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.section3 .container .cards .card h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-style: italic;
+}
+
+.section3 .container .cards .card button {
+  padding: 7px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #a5c926;
+  color: white;
+}
+
+.section4 .container {
+  margin-bottom: 30px;
+}
+.section4 .container .cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 15px 0px;
+}
+
+.section4 .container .cards .card {
+  width: 20%;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.section4 .container .cards .card h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-style: italic;
+}
+
+.section4 .container .cards .card button {
+  padding: 7px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #a5c926;
+  color: white;
+}
+
+.section5 .container img {
+  width: 100%;
+  padding: 50px 0px;
+  background-position: center;
+  background-size: cover;
+  margin-bottom: 20px;
+}
+
+.section5 .container .card {
+  text-align: center;
+  align-items: center;
+}
+
+.section5 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  color: #a5c926;
+  text-align: center;
+}
+
+.section5 h1 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.section5 p {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.section5 .container .card button {
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  background-color: #a5c926;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 150px;
+}
+
+.section6 h2 {
+  text-align: center;
+  font-size: 40px;
+}
+
+.section6 h6 {
+  font-size: 30px;
+  text-align: center;
+}
+.section6 .container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.section6 .container {
+  margin-top: 50px;
+}
+
+.section6 .container .sectionInfo {
+  margin-top: 90px;
+}
+
+.section6 .container .sectionInfo h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #a5c926;
+}
+
+.section6 .container .sectionInfo p {
+  width: 450px;
+  color: #999999;
+  margin-bottom: 10px;
+}
+
+.section6 .container .sectionInfo button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  background-color: #a5c926;
+  border: none;
+  border-radius: 19px;
+  color: white;
+}
+
+.section7 .container {
+  margin-bottom: 50px;
+  align-items: center;
+}
+.section7 .container .cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section7 .container .cards .card {
+  display: flex;
+  gap: 15px;
+}
+
+.section7 .container .cards .card button {
+  padding: 8px 12px;
+  font-size: 25px;
+  border: none;
+  background-color: #a5c926;
+  color: white;
+}
+
+.section7 .container .cards .card .card1 h3 {
+  font-size: 24px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.section7 .container .cards .card .card1 span {
+  font-size: 18px;
+  color: #a5c926;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.section7 .container .cards .card2 .btn1 {
+  padding: 13px 100px;
+  border-radius: 18px;
+  background-color: #e5e5e5;
+  border: none;
+}
+
+.section7 .container .cards .card2 .btn2 {
+  padding: 13px 50px;
+  border-radius: 18px;
+  background-color: #a5c926;
+  border: none;
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #a5c926;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #111111;
+}
+
+
+.section8 .container{
+  margin-bottom: 20px;
+  text-align: center;
+}
+.section8 .container .cards{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+
+.section8 .container button{
+padding: 10px 16px;
+  background-color: #a5c926;
+  border-radius:159px;
+  border: none;
+  color: white;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer .container {
+  align-items: center;
+  padding: 22px 0px;
+}
+
+footer .container .toystore {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .container .toystore .logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+footer .container .toystore .logo .links {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  font-size: 20px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+footer{
+  background-color: #A5C926;
+  align-items: center;
+}
+footer .container .toystore .logo .links a {
+  text-decoration: none;
+}
+footer .container .toystore .logo h1 {
+  font-size: 35px;
+}
+
+footer .container .cart {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+footer .container .icons i {
+  font-size: 13px;
+  color: white;
+}
+
+footer .container .toystore .logo h1 {
+  font-size: 35px;
+  color: white;
+}
+
+footer .block h3{
+  color: white;
+}
